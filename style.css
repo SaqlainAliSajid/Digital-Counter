@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Basic&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: rgb(244, 244, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Basic", sans-serif;
+}
+
+.container {
+    background: rgb(230, 230, 234);
+    width: 400px;
+    height: 500px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.btn {
+    width: 200px;
+    height: 50px;
+    border: 2px solid black;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 14px;
+    margin: 10px;
+    font-weight: 900;
+    cursor: pointer;
+    user-select: none;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    transition: 1s;
+}
+
+.inc {
+    background: rgb(254, 215, 102);
+}
+
+.inc:hover {
+    background: rgb(231, 180, 28);
+}
+
+.dec {
+    background: rgb(42, 183, 202);
+}
+
+.dec:hover {
+    background: rgb(29, 136, 150);
+}
+
+.reset {
+    background: rgb(254, 74, 73);
+}
+
+.reset:hover {
+    background: rgb(206, 56, 56);
+}
+
+#Count {
+    user-select: none;
+    border: 2px solid black;
+    width: 200px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 900;
+    border-radius: 14px;
+    margin: 10px;
+    padding: 10px;
+}
+
+h2 {
+    /* text-align: center; */
+    font-size: 30px;
+    user-select: none;
+    margin-bottom: 10px;
+}
